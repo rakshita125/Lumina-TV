@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina TV | The Future of Streaming</title>
+    <meta name="description" content="Experience premium cinematic entertainment with Lumina TV. Stream the latest originals, sci-fi epics, and urban dramas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="logo" id="logo">LUMINA</div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+        <div class="nav-actions">
+            <!-- Simple SVG Search Icon -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="cursor: pointer;"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-video-bg"></div>
+            <div class="hero-content">
+                <span class="hero-badge">NEW ORIGINAL SERIES</span>
+                <h1 class="hero-title">Beyond the <br>Event Horizon</h1>
+                <p class="hero-description">Discover the secrets of the multiverse in this groundbreaking epic. Stream Season 1 exclusively on Lumina TV.</p>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Play Now
+                    </a>
+                    <a href="#" class="btn btn-outline">More Info</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Content Sections -->
+        <section class="section">
+            <div class="section-header">
+                <h2 class="section-title">Trending Originals</h2>
+            </div>
+            <div class="show-grid" id="trending-grid">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 0;">
+            <div class="section-header">
+                <h2 class="section-title">Sci-Fi Universe</h2>
+            </div>
+            <div class="show-grid" id="scifi-grid">
+                <!-- Injected via JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
